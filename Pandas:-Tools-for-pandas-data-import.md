@@ -1,5 +1,3 @@
-Welcome to the Python-Notes wiki!
-
 #These are ways to import data using pandas
 
 Step 1: read the file
